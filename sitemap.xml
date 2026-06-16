@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>sobre.html</loc></url>
+  <url><loc>historia.html</loc></url>
+  <url><loc>tipos.html</loc></url>
+  <url><loc>materiais.html</loc></url>
+  <url><loc>vantagens.html</loc></url>
+  <url><loc>ambientes.html</loc></url>
+  <url><loc>links.html</loc></url>
+  <url><loc>tabela.html</loc></url>
+  <url><loc>fotos.html</loc></url>
+  <url><loc>contato.html</loc></url>
+  <url><loc>secreto/segredo.html</loc></url>
+  <url><loc>layout.html</loc></url>
+  <url><loc>animacoes.html</loc></url>
+  <url><loc>atividades.html</loc></url>
+  <url><loc>atividades/01_css_responsivo/index.html</loc></url>
+  <url><loc>atividades/02_card_gamer_dinamico/index.html</loc></url>
+  <url><loc>atividades/03_flexbox_playground/index.html</loc></url>
+  <url><loc>atividades/04_animacoes_vitrine/index.html</loc></url>
+</urlset>

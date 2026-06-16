@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="Projeto acadêmico sobre móveis desenvolvido em HTML e CSS." name="description"/>
+<meta content="móveis, decoração, Uniube, HTML, CSS, projeto web" name="keywords"/>
+<meta content="COLOQUE_AQUI_SEU_TOKEN_GSC" name="google-site-verification"/>
+<!-- Google Tag Manager - substituir pelo ID real -->
+<script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');
+  </script>
+<!-- Google Analytics 4 - substituir pelo ID real -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Galeria de Fotos</title>
+<link href="css/style.css" rel="stylesheet"/>
+<meta content="#123f8c" name="theme-color"/></head>
+<body>
+<div class="progress-scroll" id="progressScroll"></div>
+<div class="preloader" id="preloader"><div class="loader-ring"></div><p>Carregando showroom...</p></div>
+<header><div class="header-tools"><span class="pill">Projeto acadêmico UNIUBE</span><button aria-label="Alternar tema" class="theme-toggle" type="button">🌙</button></div>
+<a class="uniube-topo" href="https://uniube.br/" target="_blank">
+<img alt="Logotipo da Uniube" src="imagens/uniube_logo.png"/>
+</a>
+<h1>Mundo dos Móveis</h1>
+<p>Imagens do tema</p>
+</header>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-controls="menuPrincipal" aria-expanded="false">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+<nav class="nav-principal" id="menuPrincipal"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="historia.html">História</a><a href="tipos.html">Tipos</a><a href="materiais.html">Materiais</a><a href="vantagens.html">Vantagens</a><a href="ambientes.html">Ambientes</a><a href="links.html">Links</a><a href="tabela.html">Tabela</a><a href="fotos.html">Fotos</a><a href="contato.html">Contato</a><a href="layout.html">Layout Interativo</a><a href="animacoes.html">Animações</a><a href="atividades.html">Atividades</a></nav>
+<main>
+<section>
+<h2>Galeria Premium com Fotos Modernas</h2>
+<p>Abaixo estão as novas fotos do projeto, com cozinhas planejadas, quartos modernos, racks, banheiros e detalhes técnicos dos móveis.</p>
+<div class="filtros-galeria" id="filtrosGaleria">
+<button class="filtro-btn ativo" data-filter="todos">Todos</button>
+<button class="filtro-btn" data-filter="cozinha">Cozinhas</button>
+<button class="filtro-btn" data-filter="quarto">Quartos</button>
+<button class="filtro-btn" data-filter="sala">Salas</button>
+<button class="filtro-btn" data-filter="banheiro">Banheiros</button>
+<button class="filtro-btn" data-filter="detalhes">Detalhes</button>
+</div><div class="galeria">
+<img alt="Cozinha planejada preta com acabamento cobre" data-category="cozinha" src="imagens/cozinha_preta_ambiente.jpg"/>
+<img alt="Quarto planejado com cama embutida e armários modernos" data-category="quarto" src="imagens/quarto_planejado_com_cama.jpg"/>
+<img alt="Cozinha verde modular com estilo moderno" data-category="cozinha" src="imagens/cozinha_verde_modular.jpg"/>
+<img alt="Armário planejado de quarto com acabamento amadeirado" data-category="quarto" src="imagens/quarto_armario_planejado.jpg"/>
+<img alt="Dimensões do módulo de cozinha verde" data-category="detalhes" src="imagens/cozinha_verde_dimensoes.jpg"/>
+<img alt="Diferenciais do produto com portas e puxadores" data-category="detalhes" src="imagens/cozinha_azul_diferenciais.jpg"/>
+<img alt="Cozinha preta premium em fundo claro" data-category="cozinha" src="imagens/cozinha_preta_produto.jpg"/>
+<img alt="Armário planejado aberto com nichos e gavetas" data-category="quarto" src="imagens/quarto_armario_aberto.jpg"/>
+<img alt="Dimensões da cozinha preta planejada" data-category="detalhes" src="imagens/cozinha_preta_dimensoes.jpg"/>
+<img alt="Detalhes técnicos da cozinha preta" data-category="detalhes" src="imagens/cozinha_preta_detalhes.jpg"/>
+<img alt="Cozinha aberta com organização interna" data-category="cozinha" src="imagens/cozinha_preta_aberta.jpg"/>
+<img alt="Opções de montagem interna do guarda-roupa" data-category="detalhes" src="imagens/guarda_roupa_castanho.jpg"/>
+<img alt="Painel de TV moderno com ripado e iluminação" data-category="sala" src="imagens/painel_tv_madeira.jpg"/>
+<img alt="Guarda-roupa castanho com portas longas" data-category="quarto" src="imagens/armario_quarto_vazio.jpg"/>
+<img alt="Banheiro premium com espelheira e gabinete em madeira" data-category="banheiro" src="imagens/banheiro_premium.jpg"/>
+<img alt="Gabinete de banheiro branco com tampo amadeirado" data-category="banheiro" src="imagens/banheiro_gabinete_produto.jpg"/>
+<img alt="Espelheira de banheiro com prateleira lateral" data-category="banheiro" src="imagens/banheiro_espelheira.jpg"/>
+<img alt="Ambiente de banheiro com gabinete e espelheira" data-category="banheiro" src="imagens/banheiro_ambiente.jpg"/>
+<img alt="Rack branco para sala de estar" data-category="sala" src="imagens/rack_branco_sala.jpg"/>
+<img alt="Rack grafite em sala elegante" data-category="sala" src="imagens/rack_grafite_sala.jpg"/>
+</div>
+</section>
+</main>
+<footer>
+<p>Nome: Cirilo Alfeu de Souza Staciarini | RA: 5175262</p>
+<div class="uniube-bloco">
+<img alt="Logo UNIUBE" src="imagens/uniube.png"/>
+<p>UNIUBE</p>
+</div>
+<p class="footer-extra">Site responsivo com galeria, formulário, catálogo, quiz, carrinho e interações dinâmicas.</p></footer>
+<div class="assistente-flutuante" id="assistenteFlutuante">
+  <button class="assistente-btn" type="button">💡</button>
+  <div class="assistente-box">
+    <strong>Dica do projeto</strong>
+    <p>Explore os filtros, o tema escuro, a galeria e a página de layout interativo.</p>
+  </div>
+</div>
+<button class="voltar-topo" id="voltarTopo">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
